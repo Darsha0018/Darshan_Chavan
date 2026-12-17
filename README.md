@@ -105,7 +105,7 @@ I'm a **final-year B.E. Artificial Intelligence & Data Science student** interes
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Darsha0018&show_icons=true&hide_border=true&rank_icon=github&theme=github_dark&include_all_commits=true" alt="GitHub statistics"/>
+
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Darsha0018&layout=compact&hide_border=true&theme=github_dark&langs_count=8" alt="Top languages"/>
 
 <br/>
