@@ -24,10 +24,7 @@
   </a>
 </p>
 
-<p>
-  <img src="https://komarev.com/ghpvc/?username=Darsha0018&style=flat&color=58A6FF&label=PROFILE+VIEWS" alt="Profile views"/>
-  <img src="https://img.shields.io/github/followers/Darsha0018?label=Followers&style=flat&color=58A6FF" alt="GitHub followers"/>
-</p>
+
 
 </div>
 
