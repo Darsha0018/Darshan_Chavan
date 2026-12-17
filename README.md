@@ -117,7 +117,7 @@ I'm a **final-year B.E. Artificial Intelligence & Data Science student** interes
 
 <br/>
 
-<img width="95%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Darsha0018&theme=github-compact&hide_border=true&area=true" alt="Contribution activity graph"/>
+
 
 </div>
 
